@@ -257,6 +257,9 @@ Thank you to all the amazing people who contribute to WP Next Automation!
   <a href="https://github.com/haseemajaz">
     <img src="https://avatars.githubusercontent.com/u/41672065?v=4" width="64" height="64" style="border-radius: 50%; margin: 6px;" alt="haseemajaz" title="Haseem Ajaz (@haseemajaz)">
   </a>
+  <a href="https://github.com/apps/dependabot">
+    <img src="https://avatars.githubusercontent.com/in/29110?v=4" width="64" height="64" style="border-radius: 50%; margin: 6px;" alt="dependabot[bot]" title="dependabot[bot] (@dependabot[bot])">
+  </a>
 </p>
 
 Contributions of any kind are welcome! See our [Contributing Guide](CONTRIBUTING.md) to get started.
