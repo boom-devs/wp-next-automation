@@ -18,7 +18,7 @@ Thanks for helping improve WP Next Automation.
 ~/src/
   wp-next-automation/          # this repo
   frontis-cloud-portal/        # backend (or wp-next-automation-backend)
-  wp-next-automation-dashbaord/
+  wp-next-automation-dashboard/
   wp-next-connector/
 ```
 
@@ -26,7 +26,7 @@ Thanks for helping improve WP Next Automation.
 
 ```bash
 cp ../frontis-cloud-portal/.env.example ../frontis-cloud-portal/.env
-cp ../wp-next-automation-dashbaord/.env.example ../wp-next-automation-dashbaord/.env
+cp ../wp-next-automation-dashboard/.env.example ../wp-next-automation-dashboard/.env
 ```
 
 4. Run the stack:
