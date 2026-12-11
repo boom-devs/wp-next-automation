@@ -292,12 +292,13 @@ resolve_image_sources() {
     || true)"
   DASHBOARD_BUILD_CONTEXT="$(first_existing_dir \
     "${DASHBOARD_BUILD_CONTEXT:-}" \
-    "$ROOT_DIR/../wp-next-automation-dashbaord" \
     "$ROOT_DIR/../wp-next-automation-dashboard" \
     "$ROOT_DIR/apps/dashboard" \
+    "$ROOT_DIR/wp-next-automation-dashboard" \
+    "${REAL_HOME}/Desktop/wp-next-automation-dashboard" \
+    "$ROOT_DIR/../wp-next-automation-dashbaord" \
     "$ROOT_DIR/wp-next-automation-dashbaord" \
     "${REAL_HOME}/Desktop/wp-next-automation-dashbaord" \
-    "${REAL_HOME}/Desktop/wp-next-automation-dashboard" \
     || true)"
 
   if [ -n "${PORTAL_BUILD_CONTEXT:-}" ]; then
@@ -319,7 +320,7 @@ resolve_image_sources() {
     echo "Dashboard source: $DASHBOARD_BUILD_CONTEXT (local build)"
   else
     DASHBOARD_IMAGE="${DASHBOARD_IMAGE:-ghcr.io/boom-devs/wp-next-automation-dashboard:${VERSION}}"
-    DASHBOARD_BUILD_CONTEXT="../wp-next-automation-dashbaord"
+    DASHBOARD_BUILD_CONTEXT="../wp-next-automation-dashboard"
     echo "Dashboard image:  $DASHBOARD_IMAGE (no local source found)"
   fi
 }
