@@ -82,7 +82,7 @@ services:
   dashboard:
     image: ${DASHBOARD_IMAGE:-ghcr.io/boom-devs/wp-next-automation-dashboard:1.0.0}
     build:
-      context: ${DASHBOARD_BUILD_CONTEXT:-../wp-next-automation-dashbaord}
+      context: ${DASHBOARD_BUILD_CONTEXT:-../wp-next-automation-dashboard}
       dockerfile: Dockerfile
       args:
         NEXT_PUBLIC_BACKEND_APP_URL: ${APP_URL:-http://localhost:8000}
